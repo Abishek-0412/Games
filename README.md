@@ -10,6 +10,7 @@ Free browser games. Nothing to install.
 | [Marble Inside](https://abishek-0412.github.io/Games/marble-inside/) | Swallow the world, then find it inside your own marble. |
 | [Wild Weather Cricket](https://abishek-0412.github.io/Games/wild-weather-cricket/) | Bat, bowl and appeal through sun, storms and snow. |
 | [Walk Run Vroom](https://abishek-0412.github.io/Games/walk-run-vroom/) | Dodge traffic from flip-flops to your own red car. |
+| [Stormcrown Chess](https://abishek-0412.github.io/Games/stormcrown-chess/) | Chess where every capture is a battle and the storm keeps growing. |
 
 ## Update the site
 
