@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#12111a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8433a'/%3E%3Cpath d='M18 3 7 18h7l-2 11 12-16h-8z' fill='%23fff'/%3E%3C/svg%3E" />
+  <title>Slamquake</title>
+  <script type="module" crossorigin src="./assets/index-CQ2g_iNZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Qz3D6ANQ.css">
+</head>
+<body>
+  <canvas id="view" aria-label="Wrestling ring"></canvas>
+  <div id="hud" hidden>
+    <div class="side" id="p0"><b class="name"></b><div class="bar hp"><i></i><u></u></div><div class="bar st"><i></i></div><div class="bar mo"><i></i><span></span></div><small class="held"></small></div>
+    <div class="side" id="p1"><b class="name"></b><div class="bar hp"><i></i><u></u></div><div class="bar st"><i></i></div><div class="bar mo"><i></i><span></span></div><small class="held"></small></div>
+    <button id="pause" aria-label="Pause">II</button>
+    <div id="call" aria-live="polite"></div>
+    <div id="count"></div>
+    <div id="alert" hidden><kbd>I</kbd><b>Reverse!</b></div>
+    <div id="meter" hidden><b></b><div class="track"><em></em><i></i></div><p></p></div>
+    <div id="hint" hidden></div>
+    <ul id="drills" hidden></ul>
+  </div>
+  <div id="cue" hidden><b></b><div class="track"><em></em><i></i></div></div>
+  <div id="film" hidden><strong>Replay</strong><b></b><span></span></div>
+  <div id="touch" hidden>
+    <div id="stick"><i></i></div>
+    <div id="pads"><button data-k="light">Hit</button><button data-k="heavy">Heavy</button><button data-k="grab">Grab</button><button data-k="rev">Reverse</button></div>
+    <div id="more"><button data-k="fin">Finisher</button><button data-k="sig">Signature</button><button data-k="pin">Pin</button><button data-k="use">Pick up</button></div>
+    <div id="mash"><button data-k="left">A</button><button data-k="right">D</button><button data-k="kick">Kick out</button></div>
+  </div>
+  <div id="wipe"></div>
+  <main id="menu"></main>
+  <div id="load"><h1>Slamquake</h1><div class="track"><i></i></div></div>
+</body>
+</html>

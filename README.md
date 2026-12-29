@@ -11,6 +11,7 @@ Free browser games. Nothing to install.
 | [Wild Weather Cricket](https://abishek-0412.github.io/Games/wild-weather-cricket/) | Bat, bowl and appeal through sun, storms and snow. |
 | [Walk Run Vroom](https://abishek-0412.github.io/Games/walk-run-vroom/) | Dodge traffic from flip-flops to your own red car. |
 | [Stormcrown Chess](https://abishek-0412.github.io/Games/stormcrown-chess/) | Chess where every capture is a battle and the storm keeps growing. |
+| [Slamquake](https://abishek-0412.github.io/Games/slamquake/) | Big slams, steel chairs and instant replays in a 3D wrestling ring. |
 
 ## Update the site
 
