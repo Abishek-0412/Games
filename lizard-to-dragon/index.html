@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" href="data:," />
+    <title>Lizard to Dragon</title>
+    <script type="module" crossorigin src="./assets/index-CWoM1pZI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-eWbuhU4v.css">
+  </head>
+  <body>
+    <canvas id="view" aria-label="Lizard to Dragon game"></canvas>
+    <div id="hud">
+      <div id="hearts" role="img"></div>
+      <div id="goal"><span id="label"></span><div id="bar"><i></i></div></div>
+      <button id="menuOpen">Menu</button>
+      <div id="toast" role="status"></div>
+      <div id="hint"></div>
+      <div id="stick" aria-hidden="true"><i></i></div>
+      <button id="fire" hidden>Fire <kbd>F</kbd></button>
+      <button id="dash">Dash</button>
+    </div>
+    <div id="flash"></div>
+    <dialog id="pick" closedby="none" aria-labelledby="pickTitle"><h1 id="pickTitle"></h1><p id="pickText"></p><div id="cards"></div></dialog>
+    <dialog id="dead" closedby="none" aria-labelledby="deadTitle"><h1 id="deadTitle">Knocked out</h1><p id="deadText"></p><button id="retry" autofocus>Try again</button></dialog>
+    <dialog id="end" closedby="none" aria-labelledby="endTitle"><h1 id="endTitle"></h1><img id="endPicture" alt="" /><p id="endText"></p><div id="endButtons" class="row"></div></dialog>
+    <dialog id="menu" aria-labelledby="menuTitle">
+      <h1 id="menuTitle">Paused</h1>
+      <p id="saveNote"></p>
+      <div class="row"><button id="resume" autofocus>Continue</button><button id="mute"></button></div>
+      <section><h2>Daily challenge</h2><p id="dailyText"></p><button id="dailyGo"></button></section>
+      <section><h2>Body parts <span id="partCount"></span></h2><div id="collection"></div></section>
+      <section id="hall"><h2>Your dragons</h2><div id="dragons"></div></section>
+      <section><h2>Start over</h2><p>A new egg keeps your body parts list and your dragons.</p><div class="row"><button id="restart"></button><button id="hardStart"></button></div></section>
+    </dialog>
+  </body>
+</html>
