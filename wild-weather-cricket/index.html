@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" href="data:," />
+    <title>Wild Weather Cricket</title>
+    <script type="module" crossorigin src="./assets/index-C4qYVWwT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BSAPm22p.css">
+  </head>
+  <body>
+    <canvas id="view" aria-label="Wild Weather Cricket game"></canvas>
+    <div id="hud" hidden>
+      <div id="score"><div id="line"></div><div id="need"></div><div id="log"></div></div>
+      <div id="sky"><span id="skyName"></span><i id="wind" hidden></i></div>
+      <button id="menuOpen">Menu</button>
+      <canvas id="radar" width="220" height="220" aria-hidden="true"></canvas>
+      <div id="toast" role="status"></div>
+      <div id="timing"></div>
+      <div id="umpire" role="status"></div>
+      <div id="third"><h2>Third umpire</h2><canvas id="graph" width="440" height="110"></canvas><ul id="facts"></ul><b id="verdict"></b></div>
+      <div id="controls">
+        <div id="hint"></div>
+        <div id="meter"><i id="green"></i><i id="needle"></i></div>
+        <div class="row" id="shots"><button data-shot="hit">Hit <kbd>Space</kbd></button><button data-shot="loft">Loft <kbd>W</kbd></button><button data-shot="defend">Defend <kbd>S</kbd></button></div>
+        <div class="row" id="types"></div>
+        <button id="run">Run <kbd>Space</kbd></button>
+        <button id="grab">Catch!</button>
+        <button id="howzat">Howzat! <kbd>H</kbd></button>
+        <div class="row" id="review"><button id="yes">Review <kbd>R</kbd></button><button id="no">Accept</button></div>
+      </div>
+    </div>
+    <dialog id="panel" closedby="none"></dialog>
+  </body>
+</html>

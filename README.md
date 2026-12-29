@@ -8,10 +8,11 @@ Free browser games. Nothing to install.
 |---|---|
 | [Lizard to Dragon](https://abishek-0412.github.io/Games/lizard-to-dragon/) | Beat monsters, wear their parts, and grow from a tiny lizard into a dragon. |
 | [Marble Inside](https://abishek-0412.github.io/Games/marble-inside/) | Swallow the world, then find it inside your own marble. |
+| [Wild Weather Cricket](https://abishek-0412.github.io/Games/wild-weather-cricket/) | Bat, bowl and appeal through sun, storms and snow. |
 
 ## Update the site
 
-This repository holds the built games. Their source lives in folders next to this one.
+This repository holds the built games. Their source is kept in a separate private repository.
 
 ```
 ./update.sh
