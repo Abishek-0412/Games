@@ -17,6 +17,7 @@ Free browser games. Nothing to install.
 | [Scrapsoul](https://abishek-0412.github.io/Games/scrapsoul/) | A broken machine grows with every battle. Fifty levels, eight forms, eight bosses. |
 | [Huefall](https://abishek-0412.github.io/Games/huefall/) | Match the colours, beat the animals and be first with an empty hand. |
 | [Yearbloom Solitaire](https://abishek-0412.github.io/Games/yearbloom/) | Classic solitaire where every card you send home wakes one week of the year. |
+| [Component Quest](https://abishek-0412.github.io/Games/component-quest/) | Learn JavaScript, React and TypeScript by repairing a city with real code, up to interview tasks. |
 
 ## Update the site
 
