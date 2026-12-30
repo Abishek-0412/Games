@@ -14,6 +14,7 @@ Free browser games. Nothing to install.
 | [Slamquake](https://abishek-0412.github.io/Games/slamquake/) | Big slams, steel chairs and instant replays in a 3D wrestling ring. |
 | [Ninefury](https://abishek-0412.github.io/Games/ninefury/) | Nine fighters, signature attacks and slow-motion replays. Play alone or with a friend. |
 | [Embercrow](https://abishek-0412.github.io/Games/embercrow/) | Avenge a vanished clan. Twelve bosses, lost swords and a ninja who evolves. |
+| [Scrapsoul](https://abishek-0412.github.io/Games/scrapsoul/) | A broken machine grows with every battle. Fifty levels, eight forms, eight bosses. |
 
 ## Update the site
 
