@@ -18,6 +18,7 @@ Free browser games. Nothing to install.
 | [Huefall](https://abishek-0412.github.io/Games/huefall/) | Match the colours, beat the animals and be first with an empty hand. |
 | [Yearbloom Solitaire](https://abishek-0412.github.io/Games/yearbloom/) | Classic solitaire where every card you send home wakes one week of the year. |
 | [Component Quest](https://abishek-0412.github.io/Games/component-quest/) | Learn JavaScript, React and TypeScript by repairing a city with real code, up to interview tasks. |
+| [Coil Peak](https://abishek-0412.github.io/Games/coil-peak/) | Learn Python from the first line to uv, async, data, web and interview tasks, while a snake climbs a mountain. |
 
 ## Update the site
 
