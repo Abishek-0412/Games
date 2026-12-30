@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#14100f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d8351f'/%3E%3Ctext x='16' y='25' font-family='Impact,sans-serif' font-size='26' text-anchor='middle' fill='%23ffd23f'%3E9%3C/text%3E%3C/svg%3E" />
+  <title>Ninefury</title>
+  <script type="module" crossorigin src="./assets/index-CgfRgqx9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cpwet-tF.css">
+</head>
+<body>
+  <canvas id="view" aria-label="Fighting arena"></canvas>
+  <div id="hud" hidden>
+    <div class="side" id="p0"><div class="bar"><u></u><i></i></div><div class="line"><b class="name"></b><span class="dots"><i></i><i></i></span></div><div class="ready"><span class="sign"></span><span class="rage">Rage ready</span></div><div class="combo"></div></div>
+    <div id="clock"></div>
+    <div class="side" id="p1"><div class="bar"><u></u><i></i></div><div class="line"><b class="name"></b><span class="dots"><i></i><i></i></span></div><div class="ready"><span class="sign"></span><span class="rage">Rage ready</span></div><div class="combo"></div></div>
+    <button id="pause" aria-label="Pause">II</button>
+    <div id="call" aria-live="polite"></div>
+    <div id="hint" hidden></div>
+    <div id="keys" hidden></div>
+  </div>
+  <div id="card" hidden><b></b><span></span><p></p></div>
+  <div id="film" hidden><strong>Replay</strong><span></span></div>
+  <div id="touch" hidden>
+    <div id="stick"><i></i></div>
+    <div id="steps"><button data-k="up" aria-label="Sidestep away">&#8598;</button><button data-k="dn" aria-label="Sidestep closer">&#8600;</button></div>
+    <div id="pads"><button data-k="lp">Left punch</button><button data-k="rp">Right punch</button><button data-k="lk">Left kick</button><button data-k="rk">Right kick</button></div>
+    <div id="more"><button data-k="rage">Rage</button><button data-k="sign">Signature</button><button data-k="grab">Throw</button></div>
+  </div>
+  <div id="wipe"></div>
+  <main id="menu"></main>
+  <div id="load"><h1>Ninefury</h1><div class="track"><i></i></div></div>
+</body>
+</html>

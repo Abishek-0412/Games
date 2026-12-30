@@ -12,6 +12,7 @@ Free browser games. Nothing to install.
 | [Walk Run Vroom](https://abishek-0412.github.io/Games/walk-run-vroom/) | Dodge traffic from flip-flops to your own red car. |
 | [Stormcrown Chess](https://abishek-0412.github.io/Games/stormcrown-chess/) | Chess where every capture is a battle and the storm keeps growing. |
 | [Slamquake](https://abishek-0412.github.io/Games/slamquake/) | Big slams, steel chairs and instant replays in a 3D wrestling ring. |
+| [Ninefury](https://abishek-0412.github.io/Games/ninefury/) | Nine fighters, signature attacks and slow-motion replays. Play alone or with a friend. |
 
 ## Update the site
 
